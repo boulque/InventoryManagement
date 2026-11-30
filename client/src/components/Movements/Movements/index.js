@@ -113,14 +113,14 @@ function Movements({setTitle}) {
 
     const gridCols = [
         {
-            display: i => i.image,
+            display: i => i.product.image,
             type: colType.Image,
             align: cellAlign.Center,
             width: 70
         },
         {
             name: 'Name',
-            display: i => i.name,
+            display: i => i.product.name,
             width: 220
         },
         {
@@ -130,15 +130,21 @@ function Movements({setTitle}) {
         },
         {
             name: 'Category',
-            display: i => i.category,
+            display: i => i.product.category,
             width: 140,
             list: productCategories
         },
         {
             name: 'Brand',
-            display: i => i.brand,
+            display: i => i.product.brand,
             width: 140,
             list: productBrands
+        },
+        {
+            name: 'Barcode',
+            display: i => i.product.barcode,
+            width: 100,
+            align: cellAlign.Center
         }
     ];
 

@@ -29,7 +29,7 @@ namespace InventoryManagement.Controllers
                 .Where(item => item.WarehouseID == warehouseID)
                 .Include(item => item.Product)
                 .Include(item => item.Warehouse)
-                .Include(item => item.Product!.ProjectFile)
+                .Include(item => item.Product.ProjectFile)
                 .OrderByDescending(item => item.LastUpdate)
                 .ToListAsync();
             return Json(inventoryItems);
